@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+target/
+*.class
+*.jar
+*.war
+
+# Vagrant
+.vagrant/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Certificates and secrets
+*.pem
+*.key
+credentials.json
